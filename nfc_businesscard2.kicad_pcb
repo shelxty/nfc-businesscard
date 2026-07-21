@@ -122,9 +122,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gerbers/")
 		)
 	)
 	(footprint "easyeda2kicad:XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH"
@@ -804,7 +804,7 @@
 	(footprint "LED_SMD:LED_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "2ffdbe73-83d1-4250-9b6a-ee82a6ab2a9c")
-		(at 87 74.5)
+		(at 87 76.5)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
 		(property "Reference" "D1"
@@ -1030,7 +1030,7 @@
 	(footprint "nfc_antenna:25X48MM_NFC_ANTENNA"
 		(layer "F.Cu")
 		(uuid "67e980e4-7d9a-44a1-95ca-4140a474c4f7")
-		(at 93.15 58.15)
+		(at 93 60.5)
 		(property "Reference" "L1"
 			(at 0 -14.92605 0)
 			(layer "F.SilkS")
@@ -1660,268 +1660,8 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
-		(layer "F.Cu")
-		(uuid "9e9b2492-2d97-4e97-95fc-70b7a96054ec")
-		(at 96.5 73.5 -90)
-		(descr "Through hole straight pin header, 1x02, 1.00mm pitch, single row")
-		(tags "Through hole pin header THT 1x02 1.00mm single row")
-		(property "Reference" "J2"
-			(at 0 -1.61 90)
-			(layer "F.SilkS")
-			(uuid "ed662bd3-af98-4a21-9198-42f5373ef943")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 0 2.61 90)
-			(layer "F.Fab")
-			(uuid "8a2a9b42-8c0e-4d83-b318-69cad97bd0d7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "965c6efc-0642-4e16-bf3c-9aa9e445f716")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "36257418-d9a6-4d25-903a-98cd4dfd9cd1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8c1c3bc5-75fb-4760-abbf-4cb39273f595")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(sheetname "/")
-		(sheetfile "nfc_businesscard2.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -0.745 1.61)
-			(end -0.41003 1.61)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c6312be4-7e55-4b19-8789-5de9253220a5")
-		)
-		(fp_line
-			(start 0.41003 1.61)
-			(end 0.745 1.61)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2479f0b9-59b2-4e1c-b1ba-fd601bbaae6f")
-		)
-		(fp_line
-			(start -0.745 0.735)
-			(end -0.745 1.61)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "92bf7ebc-6e12-495f-923b-19cc76cdd318")
-		)
-		(fp_line
-			(start -0.745 0.735)
-			(end -0.685565 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "dfbe3116-b47b-4ae7-9e7d-e90d320923ad")
-		)
-		(fp_line
-			(start 0.685565 0.735)
-			(end 0.745 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8882d9db-2131-43c9-bfc4-22755a786317")
-		)
-		(fp_line
-			(start 0.745 0.735)
-			(end 0.745 1.61)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "702cd3cb-8f5f-434d-a7c6-e1b143abf9e3")
-		)
-		(fp_line
-			(start -0.745 0)
-			(end -0.745 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "caf3da41-9fcd-4acb-a79e-feadd63f7ee9")
-		)
-		(fp_line
-			(start -0.745 -0.735)
-			(end 0 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "31eb955c-c382-464d-8fb7-48251720f54f")
-		)
-		(fp_rect
-			(start -1.14 -1)
-			(end 1.14 2)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "18505833-24b8-4641-8ad9-cea417ba039c")
-		)
-		(fp_line
-			(start -0.635 1.5)
-			(end -0.635 -0.1825)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0babeeae-2213-4809-949a-05ab33cdc853")
-		)
-		(fp_line
-			(start 0.635 1.5)
-			(end -0.635 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "57043e22-0fdc-4e45-9972-c11df58dddac")
-		)
-		(fp_line
-			(start -0.635 -0.1825)
-			(end -0.3175 -0.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "8e9d2e9c-e7d7-48b9-9339-9fa9d0b8c85d")
-		)
-		(fp_line
-			(start -0.3175 -0.5)
-			(end 0.635 -0.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "79602d7f-011a-4510-b5e0-2af40a1bc238")
-		)
-		(fp_line
-			(start 0.635 -0.5)
-			(end 0.635 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "4e03d692-3230-4134-afd0-abec5730748c")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0.5 0)
-			(layer "F.Fab")
-			(uuid "da58700e-6a94-403b-97b6-3922ca9a3027")
-			(effects
-				(font
-					(size 0.76 0.76)
-					(thickness 0.114)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0 270)
-			(size 0.85 0.85)
-			(drill 0.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(J2-Pin_1)")
-			(pinfunction "Pin_1_1")
-			(pintype "passive")
-			(uuid "4d2b418d-aa2c-47ad-98c1-b7b20e3802e2")
-		)
-		(pad "2" thru_hole circle
-			(at 0 1 270)
-			(size 0.85 0.85)
-			(drill 0.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(J2-Pin_2)")
-			(pinfunction "Pin_2_2")
-			(pintype "passive")
-			(uuid "d57b4a0e-a2a7-4b27-bbdc-4e91632512ad")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_1.00mm.3dshapes/PinHeader_1x02_P1.00mm_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(gr_rect
-		(start 67.5 43)
+		(start 67.5 45)
 		(end 118.5 81.5)
 		(stroke
 			(width 0.05)
@@ -1932,20 +1672,20 @@
 		(uuid "3c46edaf-cb39-45bd-9c0c-4ee60f32b9fd")
 	)
 	(segment
-		(start 86.0625 74.5)
-		(end 90.0625 78.5)
+		(start 86.0625 76.5)
+		(end 88.0625 78.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-K)")
-		(uuid "3489e2ec-816d-434c-9e50-cee180a537de")
+		(uuid "bb51527b-fec8-4998-a578-4150e924e9d0")
 	)
 	(segment
-		(start 90.0625 78.5)
+		(start 88.0625 78.5)
 		(end 95.05 78.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-K)")
-		(uuid "deb9d4f9-4fbb-4325-ac5d-e9480ce192f4")
+		(uuid "d0ba0940-23f8-462f-9465-2e1b9d6d1a8b")
 	)
 	(segment
 		(start 96.95 78.5)
@@ -2020,60 +1760,20 @@
 		(uuid "ed6cb0c7-bd21-43ac-962e-0cbe4b71b865")
 	)
 	(segment
-		(start 89.9375 76.5)
-		(end 91.0875 76.5)
+		(start 91.0875 76.5)
+		(end 87.9375 76.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-A)")
-		(uuid "476bccbf-1b1f-4cab-8a12-bf92b5fa093d")
-	)
-	(segment
-		(start 87.9375 74.5)
-		(end 89.9375 76.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "f2931c36-013d-4efe-bc5d-5445ad602fb1")
-	)
-	(segment
-		(start 96.5 75.21)
-		(end 95.9 75.81)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(J2-Pin_1)")
-		(uuid "963292a6-6495-4214-abbe-fcf178121ad7")
-	)
-	(segment
-		(start 96.5 73.5)
-		(end 96.5 75.21)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(J2-Pin_1)")
-		(uuid "cdd3e494-4565-4306-b998-760762859b9f")
+		(uuid "bad6e820-9dca-4d20-97a5-a221bd414b4a")
 	)
 	(segment
 		(start 95.9 75.81)
 		(end 95.9 75.9)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_1)")
+		(net "Net-(U1-LB)")
 		(uuid "fd0a6bb5-e00a-4e79-9609-fd3836eb6975")
-	)
-	(segment
-		(start 95.5 73.5)
-		(end 95.3 73.7)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(J2-Pin_2)")
-		(uuid "047b4abc-ce21-49a0-84ec-80e20115895c")
-	)
-	(segment
-		(start 95.3 73.7)
-		(end 95.3 76)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(J2-Pin_2)")
-		(uuid "fd40fdb8-d4ce-4271-b49f-55df095ce603")
 	)
 	(embedded_fonts no)
 )
